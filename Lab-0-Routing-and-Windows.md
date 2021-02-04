@@ -2,13 +2,13 @@ For this lab I had to route and reconfigure my network from scratch. After setti
 
 Listed below are all of the commands I ran in order to get these modules on my domain controller through the command line rather than a GUI:
 
-Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
+**Install-WindowsFeature AD-Domain-Services -IncludeManagementTools**
 
-Rename-Computer dc1
+**Rename-Computer dc1**
 
-Restart-Computer -Force
+**Restart-Computer -Force**
 
-Install-ADDSForest -DomainName hermione.local -InstallDNS
+**Install-ADDSForest -DomainName hermione.local -InstallDNS**
 
 ![image](https://user-images.githubusercontent.com/70775749/106908360-3d6fd480-66cd-11eb-8984-07d88517a6f9.png)
 
