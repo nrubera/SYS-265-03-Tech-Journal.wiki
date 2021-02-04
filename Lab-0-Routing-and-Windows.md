@@ -1,6 +1,7 @@
 For this lab I had to route and reconfigure my network from scratch. After setting up both my firewall and domain controller networking, I installed AD Domain Services on my controller through PowerShell.
 
 Listed below are all of the commands I ran in order to get these modules on my domain controller through the command line rather than a GUI:
+
 Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
 
 Rename-Computer dc1
