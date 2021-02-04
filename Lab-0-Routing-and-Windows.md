@@ -10,4 +10,10 @@ After I set up all of my DNS zones and added all computers to the domain, everyt
 
 ![image](https://user-images.githubusercontent.com/70775749/106932862-3f925d00-66e6-11eb-939f-6cda069ea792.png)
 
+Also, all of my DNS records are working properly as shown by this command.
+
+![image](https://user-images.githubusercontent.com/70775749/106933288-be879580-66e6-11eb-8d49-fd8d04807dd0.png)
+
+
+
 
