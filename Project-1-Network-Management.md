@@ -20,6 +20,8 @@ Go into your server manager and turn off your IE Enhanced Security Configuration
 
 ![image](https://user-images.githubusercontent.com/70775749/107809773-a2fd3a00-6d39-11eb-90da-c9bb99c36eeb.png)
 
-Download Angry IP Scanner and Java onto MGMT01to allow the executable version of the app to work properly. 
+Download Angry IP Scanner and Java onto MGMT01to allow the executable version of the app to work properly. Run Angry IP Scanner. The default range should be 10.0.5.0 to 10.0.5.255. Running it once should bring up every IP in the range. Red means that it doesn’t exist, green means it has ports open, as evidenced by the ports section, and blue indicates that it’s running but doesn’t actively h
+are ports open.
+
 
 ![image](https://user-images.githubusercontent.com/70775749/107809809-b14b5600-6d39-11eb-8f33-3a372b7982ac.png)
