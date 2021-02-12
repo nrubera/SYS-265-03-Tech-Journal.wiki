@@ -34,3 +34,15 @@ After taking both Workstation and Web Server down:
 
 ![image](https://user-images.githubusercontent.com/70775749/107810501-c70d4b00-6d3a-11eb-9aa4-39509b23aca3.png)
 
+## Pros and Cons of Angry IP Scanner (Recommended)
+
+**Pros**
+* Easy to setup and configure
+* Nice UI that shows multiple sets of information and it easy to understand
+* Built in Help function with a dictionary for basic terms like Feeder, Fetcher, Open Port, Downed Host, etc.
+
+**Cons**
+* Doesn’t tell you if a host is down, the IP just won’t be there
+* Limited with the alerts you can make
+
+
