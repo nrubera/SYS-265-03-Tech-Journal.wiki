@@ -8,8 +8,11 @@ Open NMon01. This is primarily where we’re gonna host everything.
 First, we need the prerequisites. We need Apache, PHP, and some libraries. Type yum install -y httpd httpd-tools php gcc glibc glibc-common gd gd-devel make net-snmp to get all you need.
 
 Next, create a Nagios user and group. Do this by typing useradd nagios, and then groupadd nagcmd. Add the Nagios and Apache users to the group. Afterwards, we download the Nagios Core and the Nagios Plugin. We first have to make a directory: /root/nagios. Change to that, and we can begin the process. Use wget on the following urls: 
+
 https://assets.nagios.com/downloads/nagioscore/releases/nagios-4.4.5.tar.gz
+
 https://nagios-plugins.org/download/nagios-plugins-2.2.1.tar.gz 
+
 Next, extract them, with tar -xvf nagios-4.4.5.tar.gz, and the same for nagios-plugins-2.2.1.tar.gz.
 
 Time to configure the core. Change directory to nagios-4.4.5/ and configure with the command ./configure --with-command-group=nagcmd. Compile it with make all and install the libraries into the machine with make install. Install the init scripts with make install-init. We also really want Nagios to work with the command line, so make install-command mode to get that. We should get some sample files as well, so make install-config.
