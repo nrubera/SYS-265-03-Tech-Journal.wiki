@@ -99,13 +99,18 @@ This happens because the way Nagios is checking to see if the system is up and r
 
 ### Installing Nagios Client (nrpe) on CentOS
 Type yum -y install wget openssl-devel and press Enter
+
 Type cd /tmp and press Enter
+
 Type wget http://assets.nagios.com/downloads/nagiosxi/agents/linux-nrpe-agent.tar.gz and press Enter
+
 Type tar xzf linux-nrpe-agent.tar.gz and press Enter
+
 Type cd linux-nrpe-agent and press Enter
+
 Type ./fullinstall and press Enter
+
 Type y and press Enter
-When prompted, type the IP Address of your Nagios Core host, for example:
 
 
 
