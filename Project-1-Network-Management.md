@@ -21,3 +21,7 @@ Now we gotta customize the configuration. Open contacts.cfg with your preferred 
 
 Ready to get funky with web interfaces? In the Nagios 4.4.5 directory, make install-webconf to configure the web interface for Nagios. The nagiosadmin user is already created, but it needs a password. Type htpasswd -s -c /usr/local/nagios/etc/htpasswd.users nagiosadmin. Restart Apache to make them take effect.
 Next we have to compile and install the plugin. Go to /root/nagios and change into the nagios-plugins-2.2.1/ plugin directory from there. All you have to do is configure using ./configure --with-nagios-user=nagios --with-nagios-group=nagios and make, then make install. Go back up to the Nagios directory and type /usr/local/nagios/bin/nagios -v /usr/local/nagios/etc/nagios.cfg to verify the files.
+
+![image](https://user-images.githubusercontent.com/70775749/108377551-28696a00-71d2-11eb-87fc-dc39d1b8edc6.png)
+
+We also have to make sure Nagios works across reboots. In root, enable nagios and httpd, and then start nagios.service.
