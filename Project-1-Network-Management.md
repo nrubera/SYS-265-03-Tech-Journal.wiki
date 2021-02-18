@@ -25,3 +25,5 @@ Next we have to compile and install the plugin. Go to /root/nagios and change in
 ![image](https://user-images.githubusercontent.com/70775749/108377551-28696a00-71d2-11eb-87fc-dc39d1b8edc6.png)
 
 We also have to make sure Nagios works across reboots. In root, enable nagios and httpd, and then start nagios.service.
+
+### Installing Nagios Client ++ on Windows
