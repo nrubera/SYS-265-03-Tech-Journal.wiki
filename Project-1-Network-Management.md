@@ -27,3 +27,16 @@ Next we have to compile and install the plugin. Go to /root/nagios and change in
 We also have to make sure Nagios works across reboots. In root, enable nagios and httpd, and then start nagios.service.
 
 ### Installing Nagios Client ++ on Windows
+Next, please connect to your nagios core by entering the Ip address you assigned earlier. At this step it will ask you to enter in your username and password. Unless changed your username should be: nagiosadmin And the password should have been set in an early step.
+
+![image](https://user-images.githubusercontent.com/70775749/108377785-5fd81680-71d2-11eb-822d-e6ecd861f59e.png)
+
+This is what it will look like when you first log in.
+
+![image](https://user-images.githubusercontent.com/70775749/108377865-73837d00-71d2-11eb-97c1-c8876191d91c.png)
+
+Now that we know the webclient it working, we will need to install NSClient++
+To do so please go to this link:  https://sourceforge.net/projects/nscplus/files/latest/download/
+Steps on going the the install are below:
+
+
