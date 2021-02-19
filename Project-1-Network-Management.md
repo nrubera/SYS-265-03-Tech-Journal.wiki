@@ -112,6 +112,40 @@ Type ./fullinstall and press Enter
 
 Type y and press Enter
 
+![image](https://user-images.githubusercontent.com/70775749/108440256-c4ba5d80-7220-11eb-8e52-f7e1f715b2f2.png)
+
+![image](https://user-images.githubusercontent.com/70775749/108440271-ce43c580-7220-11eb-80f3-3ecb709bc83b.png)
+
+Type cd /tmp and press Enter
+
+Type wget http://assets.nagios.com/downloads/nagiosxi/agents/linux-nrpe-agent.tar.gz and press Enter
+
+![image](https://user-images.githubusercontent.com/70775749/108440310-def43b80-7220-11eb-8f49-76d3b4d4c17b.png)
+
+Type tar xzf linux-nrpe-agent.tar.gz and press Enter
+
+Type cd linux-nrpe-agent and press Enter
+
+Type ./fullinstall and press Enter
+
+![image](https://user-images.githubusercontent.com/70775749/108440353-f501fc00-7220-11eb-9bfd-4996113ac598.png)
+
+When prompted, type the IP Address of your Nagios Core host
+
+![image](https://user-images.githubusercontent.com/70775749/108440390-06e39f00-7221-11eb-9367-8338347d6d63.png)
+
+Sources:
+
+https://support.nagios.com/kb/article/nagios-core-installing-nagios-core-from-source-96.html#CentOS
+
+https://www.tecmint.com/install-nagios-in-linux/
+
+https://tecadmin.net/install-nrpe-on-centos-rhel/
+
+
+
+
+
 
 
 
