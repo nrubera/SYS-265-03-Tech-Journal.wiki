@@ -2,6 +2,6 @@
 
 ## Installation Process 
 
-1. You must first install docker on to the system you want to use. For this, use `sudo apt-get install docker.io -y` this will add docker tothe system.
+1. You must first install docker on to the system you want to use. For this, use _`sudo apt-get install docker.io -y`_ this will add docker tothe system.
 
-2. Clone the git repository to get all of the required files for the botnet. For this, use `git clone https://github.com/malwaredllc/byob.git`
+2. Clone the git repository to get all of the required files for the botnet. For this, use _`git clone https://github.com/malwaredllc/byob.git`_
