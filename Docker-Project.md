@@ -7,3 +7,5 @@
 2. Clone the git repository to get all of the required files for the botnet. For this, use _`git clone https://github.com/malwaredllc/byob.git`_
 
 3. Navigate to the directory you cloned the git to and go into the web-gui directory. From there run  startup script with _`./startup.sh`_
+
+Note: This script will take a long time to run the first time through
