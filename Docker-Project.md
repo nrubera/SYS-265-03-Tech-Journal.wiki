@@ -9,3 +9,9 @@
 3. Navigate to the directory you cloned the git to and go into the web-gui directory. From there run  startup script with _`./startup.sh`_
 
 Note: This script will take a long time to run the first time through
+
+4. Once the script runs a reboot will be required for the first time you run the script.
+
+5. Once booted back up, run the script again, this will only take a few seconds
+
+6. Connect to the ip shown in the script and configure your botnet!
