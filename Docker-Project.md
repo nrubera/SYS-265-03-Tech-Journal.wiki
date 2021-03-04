@@ -15,3 +15,5 @@ Note: This script will take a long time to run the first time through
 5. Once booted back up, run the script again, this will only take a few seconds
 
 6. Connect to the ip shown in the script and configure your botnet!
+
+![image](https://user-images.githubusercontent.com/70775749/110014244-904ea300-7cf0-11eb-8294-b367b047e902.png)
