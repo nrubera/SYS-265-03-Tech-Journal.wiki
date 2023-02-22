@@ -1,8 +1,5 @@
 # Nagios Network Monitoring
 
-## Description
-Team 3 consisting of Jahseem M, Nick R, John T, Tanner W and chose to implement Nagios Core on a network in order to monitor the network and its hosts.
-
 ## Build Documentation
 Open NMon01. This is primarily where we’re gonna host everything.
 First, we need the prerequisites. We need Apache, PHP, and some libraries. Type yum install -y httpd httpd-tools php gcc glibc glibc-common gd gd-devel make net-snmp to get all you need.
